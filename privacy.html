@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tendrell Pilot — Privacy Policy</title>
+  <style>
+    :root { --ink: #2d2640; --muted: #5c5470; --cyan: #0891b2; }
+    body {
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 2.5rem;
+      max-width: 42rem;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      font-size: 11pt;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 0.25rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.25rem; }
+    h2 { font-size: 1rem; margin: 1.25rem 0 0.4rem; color: var(--cyan); }
+    p, li { margin: 0.4rem 0; }
+    ul { padding-left: 1.2rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 10pt; margin: 0.5rem 0; }
+    th, td { border: 1px solid #ddd; padding: 0.35rem 0.45rem; text-align: left; vertical-align: top; }
+    th { background: #f7f4fc; }
+    a { color: var(--cyan); }
+    footer { margin-top: 2rem; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <h1>Tendrell Pilot — Privacy Policy</h1>
+  <p class="meta"><strong>Effective:</strong> December 27, 2026 · Applies to the Tendrell TestFlight beta · <strong>Contact:</strong> <a href="mailto:adam.pritchard1@gmail.com">adam.pritchard1@gmail.com</a></p>
+
+  <h2>What Tendrell does</h2>
+  <p>Tendrell helps you find relevant people in the same room over Bluetooth. You can see who's nearby, send a Meet, and if they accept, find each other.</p>
+
+  <h2>1. What your phone shares with other phones nearby</h2>
+  <p>When Tendrell is open and you're not vanished, your phone broadcasts your profile directly to other Tendrell phones nearby over Bluetooth. This includes:</p>
+  <ul>
+    <li>First and last name, job title and company</li>
+    <li>LinkedIn handles, if you added them</li>
+    <li>Topics you've listed</li>
+  </ul>
+  <p>This goes <strong>phone to phone</strong>. We don't receive or store these broadcasts. Anyone running Tendrell within Bluetooth range can see them. <strong>Vanish</strong> stops broadcasting immediately.</p>
+  <p>Your <strong>contact email is never broadcast</strong>. It goes to one specific person only when you choose to share it (<strong>Send my email</strong> after <strong>Not now</strong>, or <strong>Exchange info</strong> during a Meet).</p>
+
+  <h2>2. What we collect (sent to our server)</h2>
+  <p>When the app is connected to our <strong>pilot server</strong> (TestFlight builds with analytics enabled), we collect:</p>
+  <table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr><td>Email address and name, from your profile when you first <strong>Save</strong></td><td>Pilot install registry + analytics</td></tr>
+    <tr><td>A pseudonymous app ID (<code>observer_short_id</code>)</td><td>Link usage events from the same install</td></tr>
+    <tr><td>Product interactions (Meets, Accept / Not now, tracking, alerts, time on Discover)</td><td>Learn how the pilot is used</td></tr>
+    <tr><td>Performance data (e.g. invite delivery timing)</td><td>Find reliability problems</td></tr>
+  </table>
+  <p>If server features aren't configured, this analytics data isn't sent.</p>
+  <p>All of this is <strong>linked to you</strong>. It is used only to understand and improve Tendrell (<strong>Analytics</strong> in App Privacy — not advertising or tracking across apps).</p>
+
+  <h2>3. What we don't do</h2>
+  <ul>
+    <li>No advertising, no tracking across other apps or websites, no selling or sharing data with data brokers.</li>
+    <li>No location collection. Proximity is worked out on your phone from Bluetooth signal and isn't sent to us.</li>
+    <li>No access to your contacts or photos.</li>
+  </ul>
+
+  <h2>4. Permissions</h2>
+  <ul>
+    <li><strong>Bluetooth:</strong> discover people nearby and send Meets.</li>
+    <li><strong>Nearby Interaction (UWB)</strong> and <strong>camera:</strong> used only during an active Meet, to point you toward the person you accepted. Nothing from the camera is stored or sent.</li>
+    <li><strong>Notifications:</strong> alert you to incoming Meets and to tracked people nearby.</li>
+  </ul>
+
+  <h2>5. Stored only on your phone</h2>
+  <p>Your Tracking lists (people, companies, topics), your Activity log, blocked people, and your profile. Deleting the app removes them.</p>
+
+  <h2>6. Service providers</h2>
+  <p>Analytics data is stored with <strong>Supabase</strong>, our database host (United States).</p>
+
+  <h2>7. Retention and deletion</h2>
+  <p>We keep pilot data for <strong>12 months after the pilot ends</strong>, then delete it. To have your data deleted sooner, email <a href="mailto:adam.pritchard1@gmail.com">adam.pritchard1@gmail.com</a>.</p>
+
+  <h2>8. Children</h2>
+  <p>Tendrell is not intended for anyone under 18.</p>
+
+  <h2>9. Changes</h2>
+  <p>We'll update this page and change the effective date when the policy changes.</p>
+
+  <footer>
+    <p><a href="tendril-tester-guide.html">TestFlight quick guide</a></p>
+    <p>This page is not legal advice. Canonical draft: repo <code>docs/PRE_COHORT_COMMS.md</code>.</p>
+  </footer>
+</body>
+</html>
